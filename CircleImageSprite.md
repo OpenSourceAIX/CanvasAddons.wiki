@@ -1,5 +1,3 @@
-# CircleImageSprite
-
 **Currently events are not implemented yet**
 
 ## Properties
