@@ -25,3 +25,9 @@ Difference values of the colors are calculated with the followiong method:
 
 * if alpha values are both 0, difference value will always be 0
 * else Difference value = Max(red-diff, green-diff, blue-diff)
+
+## Sample
+
+(.gif file: 220k)
+
+![animation](https://user-images.githubusercontent.com/22613139/41249101-a9d36ca6-6de5-11e8-8d93-bd5ef5694b7a.gif)
