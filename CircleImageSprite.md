@@ -1,4 +1,4 @@
-**Currently events are not implemented yet**
+All properties, methods, events are same with built-in component Ball, except for the following ones:
 
 ## Properties
 
